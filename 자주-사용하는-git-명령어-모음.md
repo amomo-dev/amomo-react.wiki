@@ -14,21 +14,25 @@
 ## git 원격 저장소 추가
 ```
    > git remote add origin {깃헙 리포지토리 url}
- [간단하게 요약하자면 아래 세줄? 하단에 자세히 써놨습니다.]
+```
+간단하게 요약하자면 아래 세줄? 하단에 자세히 써놨습니다.
+```
  git fetch origin --prune
  git merge origin/develop
- git commit -m "~" 또는 git commit 하고 엔터 후 첫 줄에 ## EDIT~
+ git commit -m "~" 
+``` 
+ 또는 git commit 하고 엔터 후 첫 줄에 ## EDIT~
  (# 두개 하시면 # 하나로 들어가는 거 같아요 제 기억에 ㅋㅋ)
  다음줄부터 쓰시는거는 description으로 들어갑니다.
-```
+
 
 ## git branch 
  - 브랜치 생성
- git branch {브랜치 이름}
+ `git branch {브랜치 이름}`
  - 브랜치 확인
- git branch
+ `git branch`
  - 브랜치 변경
- git checkout {변경할 브랜치 이름}
+ `git checkout {변경할 브랜치 이름}`
  - 로컬 환경에서 변경된 파일 확인
 
 ## 파일 
