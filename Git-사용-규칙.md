@@ -24,3 +24,4 @@
 
 - [아모모 프로젝트를 위한 깃과 깃헙 사용법 by 하나](https://github.com/amomo-dev/amomo-react/wiki/%EA%B9%83%EA%B3%BC-%EA%B9%83%ED%97%99-%EC%82%AC%EC%9A%A9%EB%B2%95)
 - [Git 에서 자주 사용하는 명령어 모음 by 하나](https://github.com/amomo-dev/amomo-react/wiki/%EC%9E%90%EC%A3%BC-%EC%82%AC%EC%9A%A9%ED%95%98%EB%8A%94-git-%EB%AA%85%EB%A0%B9%EC%96%B4-%EB%AA%A8%EC%9D%8C)
+- [Github 코드리뷰 방법 정리 by 승준](https://github.com/amomo-dev/amomo-react/wiki/Github-%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0)
