@@ -1,0 +1,1 @@
+![github 코드리뷰 방법](https://user-images.githubusercontent.com/81357083/130541647-4885089e-8fd3-4827-9385-9c0d3620c770.jpg)
